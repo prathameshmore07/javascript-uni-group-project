@@ -40,16 +40,6 @@ js project improvement/
 
 ---
 
-## 🧩 Key Functions
-
-* `loadFile(event)` → Loads local video
-* `loadURL()` → Loads YouTube video
-* `togglePlay()` → Play / Pause toggle
-* `updateProgress()` → Updates progress bar
-* Volume & fullscreen handlers
-
----
-
 ## 🛠️ Technologies Used
 
 * HTML5
@@ -58,16 +48,6 @@ js project improvement/
 
 ---
 
-## 📌 Use Case
-
-Great for learning:
-
-* DOM Manipulation
-* Media Element API
-* Event Handling
-* Custom UI Controls
-
----
 
 ## ▶️ How to Run
 
